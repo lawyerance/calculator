@@ -25,9 +25,6 @@ ij_kotlin_name_count_to_use_star_import_for_members = 99
 trim_trailing_whitespace = false
 max_line_length = unset
 
-[*.{toml}]
-ij_yaml_spaces_within_brackets = false
-
 
 [*.{bat,properties}]
 charset = latin1

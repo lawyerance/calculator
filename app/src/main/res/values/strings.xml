@@ -1,10 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">计算器</string>
-    <string name="app_badge">KOTLIN</string>
 
     <string name="result_description">结果：%1$s</string>
     <string name="result_copied">结果已复制</string>
+    <string name="scientific_hint">科学计算 · %1$s</string>
+
+    <string name="history_open">查看历史记录</string>
+    <string name="history_title">历史记录</string>
+    <string name="history_subtitle">勾选可批量删除，双击记录回填计算</string>
+    <string name="history_empty">暂无计算历史</string>
+    <string name="history_empty_hint">完成一次计算后会自动记录在这里</string>
+    <string name="history_select_all">全选</string>
+    <string name="history_deselect_all">取消全选</string>
+    <string name="history_delete">删除选中</string>
+    <string name="history_delete_count">删除选中（%1$d）</string>
+    <string name="history_deleted">已删除 %1$d 条历史记录</string>
+    <string name="history_restored">已回填到计算器</string>
+    <string name="close">关闭</string>
+    <string name="history_mode_standard">标准</string>
+    <string name="history_mode_scientific">科学</string>
+    <string name="history_entry_description">%1$s，结果 %2$s</string>
+
+    <string name="mode_open">切换计算器</string>
+    <string name="mode_title">选择计算器</string>
+    <string name="mode_subtitle">标准计算与科学计算可以随时切换</string>
+    <string name="mode_standard_title">标准计算器</string>
+    <string name="mode_standard_description">四则运算、百分比与正负号</string>
+    <string name="mode_scientific_title">科学计算器</string>
+    <string name="mode_scientific_description">三角函数、对数、幂、常量与括号</string>
+    <string name="mode_current">当前</string>
+    <string name="mode_select">选择</string>
+
+    <string name="calculator_standard">标准计算器</string>
+    <string name="calculator_scientific">科学计算器</string>
 
     <string name="key_clear">全部清除</string>
     <string name="key_backspace">退格</string>
@@ -15,4 +44,20 @@
     <string name="key_multiply">乘</string>
     <string name="key_divide">除以</string>
     <string name="key_decimal">小数点</string>
+    <string name="key_sign">正负号</string>
+    <string name="key_left_parenthesis">左括号</string>
+    <string name="key_right_parenthesis">右括号</string>
+    <string name="key_square">平方</string>
+    <string name="key_power">幂运算</string>
+    <string name="key_reciprocal">倒数</string>
+    <string name="key_pi">圆周率</string>
+    <string name="key_e">自然常数</string>
+    <string name="key_sin">正弦</string>
+    <string name="key_cos">余弦</string>
+    <string name="key_tan">正切</string>
+    <string name="key_ln">自然对数</string>
+    <string name="key_log">常用对数</string>
+    <string name="key_sqrt">平方根</string>
+    <string name="key_angle_degrees">角度单位：度，点击切换为弧度</string>
+    <string name="key_angle_radians">角度单位：弧度，点击切换为度</string>
 </resources>

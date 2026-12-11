@@ -6,6 +6,7 @@
 
     <color name="text_primary">#F7F8FC</color>
     <color name="text_secondary">#8B93A7</color>
+    <color name="text_history">#C4CAD8</color>
     <color name="accent">#FFC46B</color>
     <color name="error">#FF7A7A</color>
 
@@ -15,6 +16,14 @@
     <color name="key_operator_text">#1B1406</color>
     <color name="key_operator_active">#3B2B10</color>
     <color name="key_stroke">#16FFFFFF</color>
+
+    <color name="dialog_background">#151A24</color>
+    <color name="dialog_stroke">#2A3342</color>
+    <color name="history_row">#1A1F2B</color>
+    <color name="history_row_selected">#262D3B</color>
+    <color name="mode_option_selected">#2E2719</color>
+    <color name="icon_button_background">#1E2431</color>
+    <color name="chip_background">#1FFFFFFF</color>
 
     <color name="badge_background">#1AFFC46B</color>
     <color name="badge_stroke">#55FFC46B</color>

@@ -147,15 +147,15 @@ class CalculatorEngine {
         expression = "${format(accumulator!!)} ${operator.symbol}"
     }
 
-    fun equals() {
-        if (isError) return
+    fun equals(): Boolean {
+        if (isError) return false
 
         val operator = pendingOperator
         val left = accumulator
 
         if (operator != null && left != null) {
             val right = if (waitingForOperand) left else parseEntry()
-            val result = calculate(left, operator, right) ?: return
+            val result = calculate(left, operator, right) ?: return false
             expression = "${format(left)} ${operator.symbol} ${format(right)} ="
             display = format(result)
             accumulator = result
@@ -163,17 +163,18 @@ class CalculatorEngine {
             lastOperator = operator
             lastOperand = right
             waitingForOperand = true
-            return
+            return true
         }
 
-        val repeatOperator = lastOperator ?: return
-        val repeatOperand = lastOperand ?: return
+        val repeatOperator = lastOperator ?: return false
+        val repeatOperand = lastOperand ?: return false
         val current = parseEntry()
-        val result = calculate(current, repeatOperator, repeatOperand) ?: return
+        val result = calculate(current, repeatOperator, repeatOperand) ?: return false
         expression = "${format(current)} ${repeatOperator.symbol} ${format(repeatOperand)} ="
         display = format(result)
         accumulator = result
         waitingForOperand = true
+        return true
     }
 
     fun backspace() {

@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "simple-calc"
+rootProject.name = "calculator"
 include(":app")
