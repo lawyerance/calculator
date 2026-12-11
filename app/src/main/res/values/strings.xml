@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">计算器</string>
+    <string name="app_badge">KOTLIN</string>
+
+    <string name="result_description">结果：%1$s</string>
+    <string name="result_copied">结果已复制</string>
+
+    <string name="key_clear">全部清除</string>
+    <string name="key_backspace">退格</string>
+    <string name="key_percent">百分比</string>
+    <string name="key_equals">等于</string>
+    <string name="key_add">加</string>
+    <string name="key_subtract">减</string>
+    <string name="key_multiply">乘</string>
+    <string name="key_divide">除以</string>
+    <string name="key_decimal">小数点</string>
+</resources>
